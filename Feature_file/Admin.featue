@@ -1,0 +1,55 @@
+feature: Adding the admin functionlity
+
+Scenario: Adding valid admin
+
+Given user is dashboard page
+Then user should see admin module
+When user can click the admin module
+Then user should see user Management dropdown
+When user should select the user in dropdown 
+Then user should see the Add button
+When can click the Add button
+Then user should see the add user page 
+And user should see the user Role dropdown
+And user should see the status dropdown
+And user should see the Employee Name text box
+And user should see the username text box
+And user should see the password text box
+And user should see the conform password text box
+And user should see the save button 
+When user can select the Admin in user role dropdown
+And user can select the Enable in status dropdown
+And user can enter the valid name in name textbox
+And user can enter the vaild username in textbox
+And user can enter the password in password textbox
+And user can re enter the password in conform password textbox
+And user click the save button
+Then user should the popup record succesfully
+
+Scenario: editing the valid admin
+
+Given user is dashboard page
+Then user should see admin module
+When user can click the admin module
+Then user should see user Management dropdown
+When user should select the user in dropdown
+Then user should see the user page
+And user should see the record found table
+And user should see the added rocord admin2 in record table
+And user should see the edit button option in admin2
+When user can click the edit button option in admin2
+Then user should see the Edit user module
+When user can enter vlaid user name in username textbox
+And user click the save button
+Then user should the popup record succesfully
+
+Scenario: Deleting the admin
+
+Given user is dashboard page
+Then user should see admin module
+When user can click the admin module
+Then user should see user Management dropdown
+When user should select the user in dropdown
+Then user should see the user page
+And user should see the record found table
+And user should see the added rocord admin2 in record table
